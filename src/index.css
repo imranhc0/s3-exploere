@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+/* Design system: buttons, cards, inputs (plain CSS, no @apply for Tailwind v4) */
+.card {
+  border-radius: 16px;
+  background: rgba(255,255,255,0.9);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(0,0,0,0.05);
+}
+.gradient-card {
+  padding: 1px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(56,189,248,0.6), rgba(139,92,246,0.5), rgba(236,72,153,0.6));
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 10px;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 200ms ease;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  border: 1px solid rgba(0,0,0,0.05);
+}
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn-primary {
+  color: #fff;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  border: none;
+}
+.btn-primary:hover { filter: brightness(1.05); }
+.btn-outline {
+  background: #fff;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+.btn-outline:hover { background: #f9fafb; }
+.btn-ghost {
+  background: #fff;
+  color: #374151;
+}
+.btn-ghost:hover { background: #f9fafb; }
+.input, .select {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  background: rgba(255,255,255,0.85);
+  padding: 0.5rem 0.75rem;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+  outline: none;
+}
+.input:focus, .select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.25);
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  padding: 0.125rem 0.625rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.05) inset;
+}
+.brand-gradient {
+  background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #ec4899 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Decorative background utility used on the App wrapper */
+.app-bg {
+  background-image:
+    radial-gradient(30% 40% at 20% 10%, rgba(59,130,246,0.15), rgba(255,255,255,0) 60%),
+    radial-gradient(30% 40% at 80% 10%, rgba(147,51,234,0.18), rgba(255,255,255,0) 60%),
+    radial-gradient(40% 50% at 50% 100%, rgba(236,72,153,0.15), rgba(255,255,255,0) 60%);
+}
+
